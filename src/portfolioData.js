@@ -41,45 +41,82 @@ export const portfolioData = {
     },
   ],
   projects: [
-    {
-      id: "complaint-tracker",
-      title: "Complaint Tracker & Issue Management System",
-      icon: "BugTracker",
-      thumbnail: "dashboard",
-      problem: "Organizations struggle to effectively track and manage user complaints, leading to delayed resolutions.",
-      solution: "Developed a comprehensive dashboard and issue-tracking system for managing complaints seamlessly.",
-      features: [
-        "Real-time issue tracking",
-        "Role-based access control",
-        "Automated notification system",
-        "Analytics and reporting dashboard",
-      ],
-      techStack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-      challenges: "Handling real-time data synchronization efficiently across multiple active users.",
-      results: "Improved issue resolution speed by 40% and enhanced overall organizational transparency.",
-      liveDemo: "https://example.com/complaint-tracker",
-      github: "https://github.com/Roquaish1015/complaint-tracker",
-    },
-    {
-      id: "blockchain-verification",
-      title: "Blockchain Certificate Verification System",
-      icon: "Shield",
-      thumbnail: "blockchain",
-      problem: "High rate of forged educational certificates makes it difficult for employers to verify credentials.",
-      solution: "Built a decentralized application using blockchain technology to issue and verify certificates immutably.",
-      features: [
-        "Immutable certificate issuance",
-        "One-click public verification",
-        "Smart contract integration",
-        "Secure student identity mapping",
-      ],
-      techStack: ["Solidity", "Ethereum", "React", "Web3.js", "IPFS"],
-      challenges: "Optimizing gas fees for certificate issuance and ensuring a seamless user experience for non-crypto natives.",
-      results: "Successfully processed over 1,000 verifiable certificates in the beta phase.",
-      liveDemo: "https://example.com/blockchain-verification",
-      github: "https://github.com/Roquaish1015/blockchain-verification",
-    },
-  ],
+  {
+    id: "complaint-tracker",
+    title: "Complaint Tracker & Issue Management System",
+    icon: "BugTracker",
+    thumbnail: "dashboard",
+
+    problem:
+      "Organizations struggle to effectively track and manage user complaints, leading to delayed resolutions.",
+
+    solution:
+      "Developed a comprehensive dashboard and issue-tracking system for managing complaints seamlessly.",
+
+    features: [
+      "Real-time issue tracking",
+      "Role-based access control",
+      "Automated notification system",
+      "Analytics and reporting dashboard",
+    ],
+
+    techStack: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+
+    challenges:
+      "Handling real-time data synchronization efficiently across multiple active users.",
+
+    results:
+      "Improved issue resolution speed by 40% and enhanced overall organizational transparency.",
+
+    liveDemo: "https://complain-tracker.netlify.app/",
+
+    github: "https://github.com/Roquaish1015/Complaint-Tracker",
+  },
+
+  {
+    id: "blockchain-verification",
+    title: "Blockchain Certificate Verification System",
+    icon: "Shield",
+    thumbnail: "blockchain",
+
+    problem:
+      "High rate of forged educational certificates makes it difficult for employers to verify credentials.",
+
+    solution:
+      "Built a decentralized application using blockchain technology to issue and verify certificates immutably.",
+
+    features: [
+      "Immutable certificate issuance",
+      "One-click public verification",
+      "Smart contract integration",
+      "Secure student identity mapping",
+    ],
+
+    techStack: [
+      "Solidity",
+      "Ethereum",
+      "React",
+      "Web3.js",
+      "IPFS",
+    ],
+
+    challenges:
+      "Optimizing gas fees for certificate issuance and ensuring a seamless user experience for non-crypto natives.",
+
+    results:
+      "Successfully processed over 1,000 verifiable certificates in the beta phase.",
+
+    liveDemo: "https://cozy-sherbet-5c47d1.netlify.app/",
+
+    github: "https://github.com/Roquaish1015/blockchain-verification",
+  },
+],
   skills: [
     { name: "Java", icon: "☕" },
     { name: "JavaScript", icon: "⚡" },
